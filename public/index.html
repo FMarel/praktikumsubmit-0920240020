@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Praktikum Submit</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📚 Praktikum Submit</h1>
+
+        <p class="subtitle">
+            Upload tugas praktikum ke Azure Blob Storage
+        </p>
+
+        <form action="/submit" method="POST" enctype="multipart/form-data">
+
+            <label>NIM</label>
+            <input
+                type="text"
+                name="nim"
+                placeholder="Masukkan NIM"
+                required
+            >
+
+            <label>Nama</label>
+            <input
+                type="text"
+                name="name"
+                placeholder="Masukkan Nama"
+                required
+            >
+
+            <label>Kelas</label>
+            <input
+                type="text"
+                name="class"
+                placeholder="Masukkan Kelas"
+                required
+            >
+
+            <label>Mata Kuliah</label>
+            <input
+                type="text"
+                name="course"
+                placeholder="Masukkan Mata Kuliah"
+                required
+            >
+
+            <label>Upload File</label>
+            <input
+                type="file"
+                name="file"
+                required
+            >
+
+            <button type="submit">
+                🚀 Submit Tugas
+            </button>
+
+        </form>
+
+        <br>
+
+        <a class="task-btn" href="/task-list">
+            📄 Lihat Daftar Tugas
+        </a>
+
+    </div>
+
+</body>
+
+</html>
